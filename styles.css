@@ -1,0 +1,32 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f9fafb;
+    padding: 10px;
+    margin: 0;
+}
+.cv-content {
+    border: 2px solid #0c0101;
+    width:  80%; /* Cambia de 100vh a un porcentaje para flexibilidad */
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+#head {
+    text-align: center;
+    margin-bottom: 30px;
+}
+#head h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    margin-top: 20px;
+}
+#head h3 {
+    font-size: 1.2rem;
+    color: #0d7;
+    margin-top: 5px;
+}
